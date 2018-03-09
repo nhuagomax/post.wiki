@@ -1,7 +1,7 @@
 Ống luồn dây điện là một trong nhũng phát minh quan trọng nhằm đảm bảo sự an toàn trong việc sử dụng và bảo quản dây điện khỏi cháy nổ. Hiện nay trên thị trường có rất nhiều loại ống luồn dây điện với nhiều chất liệu khác nhau như nhựa cứng vPVC hay nhựa chịu lực HDPE.
 
 Xem thêm bài viết [tại website](https://github.com/nhuagomax/post/wiki/Cac-loai-Ong-nhua-dung-de-luon-day-dien-hien-nay) chúng tôi .
-
+![https://cdn-images-1.medium.com/max/800/0*MC7a1-XosHK8-PDK.jpg](https://cdn-images-1.medium.com/max/800/0*MC7a1-XosHK8-PDK.jpg)
 Trong đó được ưa chuộng hơn cả là loại Ống nhựa HDPE — lựa chọn tối ưu cho các công trình thi công ngầm.
 
 1. Ống nhựa HDPE được làm từ chất liệu nhựa cao cấp.
