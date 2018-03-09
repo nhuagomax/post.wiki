@@ -18,7 +18,7 @@ Nhựa HDPE cực kì bền bỉ nên có tuổi thọ rất là cao.
 Loại nhựa này có khả năng chống ăn mòn rất là tốt có thể chịu được các chất hóa học có nồng độ mạnh như muối và các axit.
 Những sản phẩm làm từ nhựa HDPE có khả năng chống rỉ không bị lão hóa hay cũ đi theo thời gian.
 
-Không chỉ chịu được nhiệt độ cao mà nhựa HDPE còn có thể chịu được nhiệt độ dưới -40 độ C. Chính vì thế nó thường được dùng làm ống dẫn ở những nơi lạnh giá mà loại nhựa thông thường không làm được. (tham khảo [https://nhuagomax.com/tin-tuc/dac-tinh-cua-nhua-hdpe.html](https://github.com/nhuagomax/post/wiki/Cach-lua-chon-Ong-nhua-gan-xoan-chiu-luc-HDPE)).
+Không chỉ chịu được nhiệt độ cao mà nhựa HDPE còn có thể chịu được nhiệt độ dưới -40 độ C. Chính vì thế nó thường được dùng làm ống dẫn ở những nơi lạnh giá mà loại nhựa thông thường không làm được. (tham khảo [https://github.com/nhuagomax/post/wiki/Cach-lua-chon-Ong-nhua-gan-xoan-chiu-luc-HDPE](https://github.com/nhuagomax/post/wiki/Cach-lua-chon-Ong-nhua-gan-xoan-chiu-luc-HDPE).
 
 Nhựa HDPE khá là nhẹ nên được dùng làm những vật gia dụng trong nhà.
 
