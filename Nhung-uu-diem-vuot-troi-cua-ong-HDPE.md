@@ -1,8 +1,9 @@
 Ngày nay ống dẫn đóng một vai trò lớn trong đời sống con người đặc biệt là ống dẫn HDPE. Đây là một vật liệu không thể thiếu trong những căn nhà để dẫn nước hay những nhà máy và các xí nghiệp.
 
-Xem thêm bài viết từ Medium : Những đặc tính của Ống nhựa xoắn HDPE , Cách lựa chọn Ống nhựa gân xoắn chịu lực HDPE
-Với những tính năng vượt trội và trải qua nhiều cải tiến ống dẫn HDPE đang dần xâm chiếm cả thị trường ống dẫn. Ống dẫn HDPE là một loại ống dẫn có nhiều ưu điểm nên luôn là sự lựa chọn hàng đầu của các nhà tiêu dùng.
+Xem thêm bài viết từ Medium : [Những đặc tính của Ống nhựa xoắn HDPE](https://github.com/nhuagomax/post/wiki/Nhung-dac-tinh-cua-Ong-nhua-xoan-HDPE) , [Cách lựa chọn Ống nhựa gân xoắn chịu lực HDPE](https://github.com/nhuagomax/post/wiki/Cach-lua-chon-Ong-nhua-gan-xoan-chiu-luc-HDPE)
 
+Với những tính năng vượt trội và trải qua nhiều cải tiến ống dẫn HDPE đang dần xâm chiếm cả thị trường ống dẫn. Ống dẫn HDPE là một loại ống dẫn có nhiều ưu điểm nên luôn là sự lựa chọn hàng đầu của các nhà tiêu dùng.
+![https://cdn-images-1.medium.com/max/800/0*yM6dCgrfeZvydTTR.jpg](https://cdn-images-1.medium.com/max/800/0*yM6dCgrfeZvydTTR.jpg)
 Và nếu bạn muốn tìm hiểu về loại ống dẫn này thì bài viết này sẽ là một nguồn tài liệu tuyệt vời cho bạn. Bài viết này sẽ tìm hiểu về những tính năng và những ưu điểm vượt trội của ống HDPE tại Nhựa Gomax nhé!
 
 1. Tính năng của ống nhựa HDPE
@@ -38,4 +39,4 @@ Có thể chịu mọi áp lực và va chạm
 
 Tôi mong bài viết này sẽ mang đến cho bạn một nguồn thông tin hữu ích về ống dẫn HDPE. Đây là một vật dụng vô cùng tuyệt vời và hữu ích trong các nhà máy. Cảm ơn các bạn đã dọc bài viết này !
 
-Trích nguồn từ : https://nhuagomax.com/tin-tuc/nhung-uu-diem-vuot-troi-cua-ong-hdpe.html
+Trích nguồn từ : [https://nhuagomax.com/tin-tuc/nhung-uu-diem-vuot-troi-cua-ong-hdpe.html](https://nhuagomax.com/tin-tuc/nhung-uu-diem-vuot-troi-cua-ong-hdpe.html)
